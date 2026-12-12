@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE UNEXPLAINED PROJECT</title>
+<style>
+body {
+  margin: 0;
+  background: #151326;
+  color: #f8f4ff;
+  font-family: Arial, sans-serif;
+}
+.shell {
+  width: 90%;
+  max-width: 760px;
+  margin: 35px auto;
+}
+.panel {
+  background: #211d37;
+  border: 1px solid #51466b;
+  border-radius: 24px;
+  padding: 30px;
+}
+.center { text-align: center; }
+.hidden { display: none !important; }
+h1 { font-size: 48px; }
+h2 { color: #f3a9ce; }
+p { line-height: 1.7; color: #bcb3d0; }
+.tag {
+  color: #d7c2ff;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 30px;
+  padding: 14px 20px;
+  font-weight: bold;
+}
+.primary {
+  background: linear-gradient(110deg,#a77be8,#d46da8);
+  color: white;
+}
+.full { width: 100%; margin-top: 20px; }
+.choice {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  text-align: left;
+  background: #2a2541;
+  color: white;
+  border: 1px solid #504665;
+}
+.choice.selected {
+  background: #59456e;
+  border: 2px solid #e1b5ed;
+}
+.progress {
+  height: 7px;
+  background: #39324f;
+  border-radius: 20px;
+  margin: 15px 0 25px;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  background: #f3a9ce;
+  width: 0;
+}
+.letter {
+  background: #fff7fb;
+  color: #67495b;
+  padding: 25px;
+  border-radius: 20px;
+  line-height: 1.9;
+}
+.letter p { color: #67495b; }
+.sign { text-align: right; color: #bd5488 !important; }
+.ending {
+  background: #fff0f6;
+  color: #74435d;
+  padding: 30px;
+  border-radius: 24px;
+  text-align: center;
+}
+.ending h1,.ending h2 { color: #c34f88; }
+</style>
+</head>
+<body>
+
+<main class="shell">
+
+<section class="panel center" id="welcome">
+  <div class="tag">CLASSIFIED PROJECT 001</div>
+  <h1>THE<br>UNEXPLAINED<br>PROJECT</h1>
+  <h2>Ate Maecy aka Kak Ish</h2>
+  <p>A highly unnecessary game for a highly questionable person.</p>
+  <p>Four missions. Random questions. Absolutely no guarantee of peace.</p>
+  <button class="primary full" onclick="startGame()">
+    ACCEPT THE MISSION →
+  </button>
+</section>
+
+<section class="panel hidden" id="game">
+  <div class="tag" id="roundTag">MISSION 01</div>
+  <p id="roundName"></p>
+  <p id="counter"></p>
+  <div class="progress"><span id="bar"></span></div>
+  <h2 id="question"></h2>
+  <p id="hint"></p>
+  <div id="choices"></div>
+  <p id="reaction" class="hidden"></p>
+  <button class="primary full" id="nextBtn"
+    disabled onclick="nextQuestion()">
+    LOCK IN ANSWER →
+  </button>
+</section>
+
+<section class="panel center hidden" id="interruption">
+  <div class="tag">SYSTEM INTERRUPTION</div>
+  <h1>WAIT A MINUTE...</h1>
+  <p>You actually made it through all those questions, Kak Ish.</p>
+  <h2>One thing is missing.</h2>
+  <p>This project has one final file. And no, it's not another question.</p>
+  <button class="primary full" onclick="revealBirthday()">
+    UNLOCK THE FINAL FILE ✨
+  </button>
+</section>
+
+<section class="hidden" id="reveal">
+  <div class="ending">
+    <h1>HAPPY BIRTHDAY!</h1>
+    <h2>ATE MAECY AKA KAK ISH ♡</h2>
+    <div style="font-size:65px">🎂🎀✨</div>
+    <p>Another year of being shorter, louder, weak,
+    a coward and STILL rich. HAHAHA. 😭</p>
+    <button class="primary full" onclick="showLetter()">
+      OPEN YOUR SPECIAL MESSAGE ♡
+    </button>
+  </div>
+</section>
+
+<section class="panel hidden" id="message">
+  <div class="center">
+    <h2>A LITTLE MESSAGE FOR YOU ♡</h2>
+    <p>One moment of sincerity. Don't get used to it. 😭</p>
+  </div>
+
+  <article class="letter">
+    <h2>Dear Ate Maecy ♡</h2>
+
+    <p>First of all, HAPPY BIRTHDAY to my
+    favourite rich person! 😭</p>
+
+    <p>Congratulations on surviving another year
+    of being short, weak, a coward and unfortunately,
+    having Timmy as your personal bully. HAHAHA.</p>
+
+    <p>But seriously, I hope you know how much
+    I appreciate having you in my life.</p>
+
+    <p>Thank you for being someone I can laugh with,
+    annoy, tease and share random moments with.
+    Thank you for putting up with my nonsense,
+    my endless teasing and all the times I choose
+    violence instead of being nice to you.
+    You honestly deserve an award for your patience.</p>
+
+    <p>I may not say it all the time, but I'm genuinely
+    grateful for you. Sometimes, it's the little
+    conversations, random jokes and silly moments
+    that make a person so special. And I'm glad
+    I get to have those moments with you.</p>
+
+    <p>As you step into another year of your life,
+    I hope you get everything your heart has been
+    wishing for. May you always be surrounded by
+    genuine people, find happiness in the little
+    things, stay healthy and have the courage to
+    go after everything you dream of.</p>
+
+    <p>I hope life will be gentle with you, even on
+    the days when things get difficult. And whenever
+    you feel like the world is a little too much,
+    I hope you remember that you have people who
+    care about you and are always rooting for you.</p>
+
+    <p>Please keep being you. Keep laughing,
+    keep shining, keep being your wonderfully
+    annoying self.</p>
+
+    <p>And don't worry, I'll always be here to remind
+    you that you're shorter than me. Some
+    responsibilities are simply too important
+    to give up. 😭</p>
+
+    <p><b>Happy birthday once again, Ate Maecy.</b></p>
+
+    <p>Thank you for being you. I'm lucky to have you,
+    and I hope we get to make many more ridiculous
+    memories together.</p>
+
+    <p><b>Stay rich, stay happy, stay healthy and
+    PLEASE try not to be a coward this year.</b></p>
+
+    <p class="sign">
+      Love you lots, Kak Ish! ♡<br>
+      — Timmy
+    </p>
+  </article>
+</section>
+
+</main>
+
+<script>
+const missions = [
+{
+ name:"PERSONALITY CHECK",
+ questions:[
+  {
+   q:"How would you describe yourself?",
+   hint:"Your reputation is at stake.",
+   a:["An absolute angel. Obviously.",
+      "A walking red flag.",
+      "A professional troublemaker.",
+      "I'm rich. That's enough personality."]
+  },
+  {
+   q:"What's your biggest disadvantage in life?",
+   hint:"Timmy has a few suggestions.",
+   a:["Being short. 😭","Being weak.",
+      "Being a coward.",
+      "Having Timmy as my personal bully."]
+  },
+  {
+   q:"How often do you think you're right?",
+   hint:"We promise not to judge.",
+   a:["Always.","Even when I'm wrong, I'm right.",
+      "I don't think. I KNOW.",
+      "Why is Timmy questioning me?"]
+  }
+]
+},
+{
+ name:"PARTNER IN CRIME",
+ questions:[
+  {
+   q:"When Timmy starts teasing you, what's your reaction?",
+   hint:"A behavioural study.",
+   a:["Fight back.","Pretend I don't care.",
+      "Get annoyed but secretly laugh.",
+      "Wonder why I tolerate this child."]
+  },
+  {
+   q:"Which Timmy insult appears most often?",
+   hint:"Choose your favourite personal attack.",
+   a:["You're shorter.","You're fat.",
+      "You're weak.","You're a coward.",
+      "ALL OF THEM."]
+  },
+  {
+   q:"If we were partners in a crime movie?",
+   hint:"Think about our survival chances.",
+   a:["One causes trouble, one makes it worse.",
+      "Two masterminds with no plan.",
+      "We get caught laughing.",
+      "Kak Ish is the boss. Timmy is the problem."]
+  }
+]
+},
+{
+ name:"THE KAK ISH KNOWS BEST TEST",
+ questions:[
+  {
+   q:"What's your official title in this duo?",
+   hint:"Select your professional designation.",
+   a:["The rich one.","The older and wiser one.",
+      "The victim of Timmy's bullying.",
+      "The partner in crime."]
+  },
+  {
+   q:"If Timmy suddenly goes quiet, what would you assume?",
+   hint:"Hypothetical situation. Don't panic.",
+   a:["She's sleeping.","She's busy.",
+      "Something is wrong. Investigate.",
+      "Finally, some peace and quiet."]
+  },
+  {
+   q:"What makes our duo work?",
+   hint:"A rare opportunity to be nice.",
+   a:["We laugh about almost anything.",
+      "We annoy each other equally.",
+      "We show up for each other.",
+      "All of the above."]
+  }
+]
+},
+{
+ name:"A LITTLE TOO PERSONAL",
+ questions:[
+  {
+   q:"What's more meaningful to you?",
+   hint:"One soft question. Just one.",
+   a:["Someone remembering little things.",
+      "Someone checking up on you.",
+      "Someone making you laugh.",
+      "Someone staying through difficult days."]
+  },
+  {
+   q:"Can someone become important without an official label?",
+   hint:"No need to overthink.",
+   a:["Definitely. Labels are overrated.",
+      "Of course. It's about the bond.",
+      "Depends on the person.",
+      "Why does this feel personal?"]
+  },
+  {
+   q:"Are you ready for the next screen?",
+   hint:"No more tests after this. Promise.",
+   a:["Just get to the point, Timmy.",
+      "I'm suspicious, but continue.",
+      "I deserve something good.",
+      "Proceed. I am ready."]
+  }
+]
+}
+];
+
+let questionIndex=0;
+let selectedAnswer=null;
+
+function startGame(){
+ document.getElementById("welcome").classList.add("hidden");
+ document.getElementById("game").classList.remove("hidden");
+ renderQuestion();
+}
+
+function renderQuestion(){
+ const missionIndex=Math.floor(questionIndex/3);
+ const question=missions[missionIndex].questions[questionIndex%3];
+
+ selectedAnswer=null;
+ document.getElementById("roundTag").textContent=
+   "MISSION 0"+(missionIndex+1);
+ document.getElementById("roundName").textContent=
+   missions[missionIndex].name;
+ document.getElementById("counter").textContent=
+   "QUESTION "+(questionIndex+1)+" / 12";
+ document.getElementById("bar").style.width=
+   ((questionIndex+1)/12*100)+"%";
+ document.getElementById("question").textContent=question.q;
+ document.getElementById("hint").textContent=question.hint;
+ document.getElementById("reaction").classList.add("hidden");
+ document.getElementById("nextBtn").disabled=true;
+
+ const choices=document.getElementById("choices");
+ choices.innerHTML="";
+
+ question.a.forEach((answer,index)=>{
+   const button=document.createElement("button");
+   button.className="choice";
+   button.textContent=String.fromCharCode(65+index)+". "+answer;
+   button.onclick=()=>{
+     selectedAnswer=answer;
+     document.querySelectorAll(".choice").forEach(
+       item=>item.classList.remove("selected")
+     );
+     button.classList.add("selected");
+     document.getElementById("reaction").textContent=
+       "Interesting answer. Timmy has been notified. Unfortunately. 😭";
+     document.getElementById("reaction").classList.remove("hidden");
+     document.getElementById("nextBtn").disabled=false;
+   };
+   choices.appendChild(button);
+ });
+}
+
+function nextQuestion(){
+ if(selectedAnswer===null)return;
+ questionIndex++;
+
+ if(questionIndex>=12){
+   document.getElementById("game").classList.add("hidden");
+   document.getElementById("interruption").classList.remove("hidden");
+ }else{
+   renderQuestion();
+ }
+}
+
+function revealBirthday(){
+ document.getElementById("interruption").classList.add("hidden");
+ document.getElementById("reveal").classList.remove("hidden");
+}
+
+function showLetter(){
+ document.getElementById("reveal").classList.add("hidden");
+ document.getElementById("message").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
